@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<root>
+
+	<!-- DB接続情報文字列 -->
+	<connectionStrings>
+		<add name="sqlsvr" connectionString="Data Source=WING_SV5; Initial Catalog = folderkanshi; User ID=sa; Password=wingwingwing" providerName="System.Data.SqlClient"/>
+		<add name="PersonalInsert.Properties.Settings.folderkanshiConnectionString" connectionString="Data Source=wing_sv5;Initial Catalog=folderkanshi;Persist Security Info=True;User ID=sa;Password=wingwingwing" providerName="System.Data.SqlClient"/>
+	</connectionStrings>
+
+	<insertSql>
+		-- 1つ目のINSERT文
+		INSERT INTO table1 (Column1, Column2)
+		VALUES (@monthStart, @nextMonthStart);
+		";
+
+		-- 2つ目のINSERT文（同一トランザクション内にまとめる場合）
+		INSERT INTO table2 (ColumnA)
+		VALUES (@nextMonthStart);
+		";
+	</insertSql>
+
+	<sql>
+		-- 複数sqlを実行する場合はここに追加
+
+	</sql>
+
+</root>
+
